@@ -11,21 +11,21 @@ building [SophistAI](https://sophistai.app) (SaaS) and [TextPilot](https://githu
 
 ## about me
 
-i'm a fullstack web devloper who can write clean and organized code that scales. currently in the finaly year of my CS undergrad course.
+i'm a fullstack web developer who can write clean and organized code that scales. graduated in 2026 with a btech in computer science from Kalyani Government Engineering College.
 
 need someone to help you build the next biggest thing? i've got your back.
 
 ### professional experience
 
 <!-- currently [open to work](https://shahank42.vercel.app/cv.pdf)! -->
-- ai-native fde @ [Heizen](https://heizen.work)
+- ex-software development engineer @ Heizen (intern → full-time)
 
 - ex-backend intern @ [Aarish Technologies Inc.](https://aarish.ai)
 - freelance web developer for various firms and NGOs
 
 ### cool achievements
 
-- 👥 700+ registered users in [SophistAI](https://sophistai.app)
+- 👥 800+ users on [SophistAI](https://sophistai.app), my solo project; reworked the first-subject flow to get 30% more users creating a subject after onboarding
 - 🏆 winners of [Diversion 2k25](https://diversion.tech) (MLH) for [SophistAI](https://sophistai.app)
 - 🥇 first runners-up at [Status Code 1](https://hackathon.iiitkaylani.ac.in) for [NF-Tree](https://nftree-one.netlify.app)
 
